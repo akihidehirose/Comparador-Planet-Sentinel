@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+dados/
+resultados/
+*.tif
+*.tiff
